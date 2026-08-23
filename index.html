@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050505" />
+  <title>Jahnvi x Billie</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <section id="intro" class="screen is-active" aria-label="Jahnvi x Billie intro">
+      <video id="introVideo" class="stage-video" autoplay muted loop playsinline preload="auto">
+        <source src="assets/intro.mp4" type="video/mp4" />
+      </video>
+      <button
+        id="enterHotspot"
+        class="mapped-hotspot intro-play-hotspot"
+        data-x="54.0" data-y="46.7" data-w="10.2" data-h="18.0"
+        aria-label="Enter Jahnvi x Billie"
+      ></button>
+    </section>
+
+    <section id="loader" class="screen loader" aria-label="Loading Jahnvi x Billie">
+      <div class="loader-vignette"></div>
+      <div class="loader-grain"></div>
+      <div class="loader-center">
+        <div class="loader-title">JAHNVI <span>x</span> BILLIE</div>
+        <div id="loaderCounter" class="loader-counter">00</div>
+        <div class="loader-track"><span id="loaderBar"></span></div>
+      </div>
+    </section>
+
+    <section id="hero" class="screen" aria-label="J's private listening room">
+      <video id="heroVideo" class="stage-video" muted loop playsinline preload="auto">
+        <source src="assets/hero.mp4" type="video/mp4" />
+      </video>
+
+      <div
+        id="clockPanel"
+        class="mapped mapped-panel clock-panel"
+        data-x="70.0" data-y="3.9" data-w="26.6" data-h="8.4"
+        aria-label="Indian Standard Time"
+      >
+        <span id="liveDate">24 August</span><span class="slashes"> // </span><span id="liveTime">00:00:00</span>
+      </div>
+
+      <div
+        id="playerPanel"
+        class="mapped mapped-panel player-panel"
+        data-x="40.0" data-y="84.7" data-w="22.7" data-h="10.6"
+        aria-label="Billie Eilish music controls"
+      >
+        <button id="seekBar" class="seek" aria-label="Seek in current song">
+          <span class="seek-line"></span>
+          <span id="seekFill" class="seek-fill"></span>
+          <span id="seekThumb" class="seek-thumb"></span>
+        </button>
+        <div class="transport">
+          <button id="prevButton" class="transport-button" aria-label="Previous Billie Eilish track">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 7h2v18H8zM24.5 7.5 12 16l12.5 8.5z"/></svg>
+          </button>
+          <button id="playButton" class="transport-button play-button" aria-label="Play or pause Billie Eilish">
+            <svg id="pauseIcon" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 7h5v18H9zM18 7h5v18h-5z"/></svg>
+            <svg id="playIcon" class="is-hidden" viewBox="0 0 32 32" aria-hidden="true"><path d="m10 6 15 10-15 10z"/></svg>
+          </button>
+          <button id="nextButton" class="transport-button" aria-label="Next Billie Eilish track">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M22 7h2v18h-2zM7.5 7.5 20 16 7.5 24.5z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <button
+        id="flowerHotspot"
+        class="mapped-hotspot flower-hotspot"
+        data-x="90.8" data-y="74.0" data-w="8.3" data-h="22.0"
+        aria-label="Throw flowers across the screen"
+      ></button>
+
+      <button id="mobileFlower" class="mobile-flower" aria-label="Throw flowers across the screen">
+        <img src="assets/handprint.png" alt="" />
+      </button>
+
+      <a id="spotifyLink" class="spotify-link" href="https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ngu2D" target="_blank" rel="noopener noreferrer" aria-label="Open This Is Billie Eilish on Spotify">SPOTIFY</a>
+      <div id="musicStatus" class="music-status" role="status"></div>
+      <div id="flowerLayer" class="flower-layer" aria-hidden="true"></div>
+    </section>
+
+    <div id="spotifyEmbed" class="spotify-embed" aria-hidden="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
